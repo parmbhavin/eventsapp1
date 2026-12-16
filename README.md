@@ -1,2 +1,2 @@
-# eventsapp1
-eventsapp1
+# eventsappstart
+This is a simple events app
